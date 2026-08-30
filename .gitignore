@@ -1,0 +1,10 @@
+﻿# Windows thumbnails & caches
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
